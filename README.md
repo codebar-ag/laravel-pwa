@@ -15,7 +15,7 @@ Laravel PWA is a package for laravel that provides an easy way to integrate Prog
 
 | Package |     PHP     |   Laravel   |
 |:-------:|:-----------:|:-----------:|
-| v14.x   |    8.5.*    |    ^13.0    |
+| v14.x   |    ^8.5     |    ^13.0    |
 | v12.0.0 | ^8.2 - ^8.4 |    12.x     |
 
 ### Upgrading to v14
