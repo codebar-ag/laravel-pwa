@@ -2,14 +2,16 @@
 
 All notable changes to `laravel-pwa` will be documented in this file.
 
+## Unreleased
+
+### Changed
+- PHP 8.6 and later are supported (`require.php` `^8.5`).
+
 ## v14.0.0 - 2026-12-08
 
 ### Breaking
 - PHP 8.5 and Laravel 13 are required; PHP 8.2–8.4 and Laravel 11 and 12 are no longer supported.
 - The version jumps from v12 to v14 to align with the other codebar-ag packages; there is no v13 release.
-
-### Changed
-- PHP 8.6 and later are supported (`require.php` `^8.5`).
 
 ### Fixed
 - The service worker only caches successful same-origin responses (no error pages, opaque responses or `no-store` responses).
