@@ -15,8 +15,14 @@ Laravel PWA is a package for laravel that provides an easy way to integrate Prog
 
 | Package |     PHP     |   Laravel   |
 |:-------:|:-----------:|:-----------:|
-| v13.0.0 |    8.5.*    |    13.x     |
+| v14.x   |     8.5     |     13      |
 | v12.0.0 | ^8.2 - ^8.4 |    12.x     |
+
+### Upgrading to v14
+
+v14 requires PHP 8.5 and Laravel 13; PHP 8.2–8.4 and Laravel 11 and 12 are no longer supported.
+The public API is unchanged. The version jumps from v12 straight to v14 to align with the other
+codebar-ag packages; there is no v13 release.
 
 ## Installation
 
